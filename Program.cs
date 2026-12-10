@@ -1,0 +1,49 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+
+var tareas = new List<Tarea>();
+bool salir = false;
+
+while (!salir)
+{
+    Console.WriteLine("\n=== GESTOR DE TAREAS ===");
+    Console.WriteLine("1. Agregar tarea");
+    Console.WriteLine("2. Listar tareas");
+    Console.WriteLine("3. Marcar como hecha");
+    Console.WriteLine("4. Eliminar tarea");
+    Console.WriteLine("5. Salir");
+    Console.Write("Seleccione una opción: ");
+
+    string? opcion = Console.ReadLine();
+
+    switch (opcion)
+    {
+        case "1":
+            // TODO: Implementar agregar tarea
+            break;
+        case "2":
+            // TODO: Implementar listar tareas
+            break;
+        case "3":
+            // TODO: Implementar marcar como hecha
+            break;
+        case "4":
+            // TODO: Implementar eliminar tarea
+            break;
+        case "5":
+            salir = true;
+            Console.WriteLine("Saliendo del sistema...");
+            break;
+        default:
+            Console.WriteLine("Opción no válida.");
+            break;
+    }
+}
+
+class Tarea
+{
+    public string Nombre { get; set; } = string.Empty;
+    public int Prioridad { get; set; }
+    public bool Completada { get; set; }
+}
