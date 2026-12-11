@@ -79,9 +79,20 @@ case "3":
     break;
             // TODO: Implementar marcar como hecha
             break;
-        case "4":
-            // TODO: Implementar eliminar tarea
-            break;
+case "4":
+    if (tareas.Count == 0)
+    {
+        Console.WriteLine("No hay tareas registradas.");
+        break;
+    }
+
+    Console.Write("Ingrese el ID de la tarea a eliminar: ");
+    if (!int.TryParse(Console.ReadLine(), out int idEliminar))
+    {
+        Console.WriteLine("ID inválido.");
+        break;
+    }
+    break;
         case "5":
             salir = true;
             Console.WriteLine("Saliendo del sistema...");
