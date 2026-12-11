@@ -53,7 +53,7 @@ case "2":
         Console.WriteLine($"{tarea.Id}. {estado} {tarea.Titulo}");
     }
     break;
-    case "3":
+case "3":
     if (tareas.Count == 0)
     {
         Console.WriteLine("No hay tareas registradas.");
@@ -66,6 +66,16 @@ case "2":
         Console.WriteLine("ID inválido.");
         break;
     }
+
+    var tareaCompletar = tareas.FirstOrDefault(t => t.Id == idCompletar);
+    if (tareaCompletar == null)
+    {
+        Console.WriteLine("No se encontró una tarea con ese ID.");
+        break;
+    }
+
+    tareaCompletar.Completada = true;
+    Console.WriteLine($"Tarea #{tareaCompletar.Id} marcada como completada.");
     break;
             // TODO: Implementar marcar como hecha
             break;
