@@ -39,10 +39,20 @@ case "1":
 
     Console.WriteLine($"Tarea #{nuevoId} agregada correctamente.");
     break;
-        case "2":
-            // TODO: Implementar listar tareas
-            break;
-        case "3":
+case "2":
+    if (tareas.Count == 0)
+    {
+        Console.WriteLine("No hay tareas registradas.");
+        break;
+    }
+
+    Console.WriteLine("\n--- LISTA DE TAREAS ---");
+    foreach (var tarea in tareas)
+    {
+        string estado = tarea.Completada ? "[X]" : "[ ]";
+        Console.WriteLine($"{tarea.Id}. {estado} {tarea.Titulo}");
+    }
+    break;
             // TODO: Implementar marcar como hecha
             break;
         case "4":
