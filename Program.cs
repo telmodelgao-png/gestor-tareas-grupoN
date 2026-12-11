@@ -92,6 +92,17 @@ case "4":
         Console.WriteLine("ID inválido.");
         break;
     }
+
+    var tareaEliminar = tareas.FirstOrDefault(t => t.Id == idEliminar);
+    if (tareaEliminar == null)
+    {
+        Console.WriteLine("No se encontró una tarea con ese ID.");
+        break;
+    }
+
+    tareas.Remove(tareaEliminar);
+    Console.WriteLine($"Tarea #{idEliminar} eliminada correctamente.");
+    break;
     break;
         case "5":
             salir = true;
