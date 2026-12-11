@@ -1,2 +1,2 @@
-Integrante Telmo Delgado cuenta 2 telmoyandel@gmail.com
-Integrante Telmo Delgado cuenta 1 telmodelgado815@gmail.com
+﻿# Gestor de Tareas - UTN
+Integrante Telmo Delgado cuenta 3 telmodelgao@gmail.com
