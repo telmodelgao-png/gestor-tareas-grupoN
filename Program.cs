@@ -28,6 +28,16 @@ case "1":
         Console.WriteLine("El título no puede estar vacío.");
         break;
     }
+
+    int nuevoId = tareas.Count == 0 ? 1 : tareas.Max(t => t.Id) + 1;
+    tareas.Add(new Tarea
+    {
+        Id = nuevoId,
+        Titulo = titulo.Trim(),
+        Completada = false
+    });
+
+    Console.WriteLine($"Tarea #{nuevoId} agregada correctamente.");
     break;
         case "2":
             // TODO: Implementar listar tareas
