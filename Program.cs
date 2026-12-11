@@ -19,9 +19,16 @@ while (!salir)
 
     switch (opcion)
     {
-        case "1":
-            // TODO: Implementar agregar tarea
-            break;
+case "1":
+    Console.Write("Ingrese el título de la tarea: ");
+    string? titulo = Console.ReadLine();
+
+    if (string.IsNullOrWhiteSpace(titulo))
+    {
+        Console.WriteLine("El título no puede estar vacío.");
+        break;
+    }
+    break;
         case "2":
             // TODO: Implementar listar tareas
             break;
